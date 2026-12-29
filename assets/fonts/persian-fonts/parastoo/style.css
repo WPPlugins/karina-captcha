@@ -1,0 +1,19 @@
+@font-face {
+  font-family: Parastoo;
+  font-style: normal;
+  font-weight: 400;
+  src: url('fonts/Parastoo.eot');
+  src: url('fonts/Parastoo.eot?#iefix') format('embedded-opentype'),
+       url('fonts/Parastoo.woff') format('woff'),
+       url('fonts/Parastoo.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: Parastoo;
+  font-style: normal;
+  font-weight: 700;
+  src: url('fonts/Parastoo-Bold.eot');
+  src: url('fonts/Parastoo-Bold.eot?#iefix') format('embedded-opentype'),
+       url('fonts/Parastoo-Bold.woff') format('woff'),
+       url('fonts/Parastoo-Bold.ttf') format('truetype');
+}

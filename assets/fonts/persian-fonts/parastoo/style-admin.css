@@ -1,0 +1,98 @@
+@font-face {
+  font-family: Parastoo;
+  font-style: normal;
+  font-weight: 400;
+  src: url('fonts/Parastoo.eot');
+  src: url('fonts/Parastoo.eot?#iefix') format('embedded-opentype'),
+       url('fonts/Parastoo.woff') format('woff'),
+       url('fonts/Parastoo.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: Parastoo;
+  font-style: normal;
+  font-weight: 700;
+  src: url('fonts/Parastoo-Bold.eot');
+  src: url('fonts/Parastoo-Bold.eot?#iefix') format('embedded-opentype'),
+       url('fonts/Parastoo-Bold.woff') format('woff'),
+       url('fonts/Parastoo-Bold.ttf') format('truetype');
+}
+
+#order_data h2,
+.components-menu-group__label,
+.components-menu-item__info,
+.components-menu-item__item,
+.rtl #wpadminbar :not(.ab-icon),
+.wc-addons-wrap .products li *,
+body {
+    font-family: Parastoo, sans-serif !important
+}
+
+code,
+kbd,
+pre {
+    font-family: Parastoo, sans-serif !important
+}
+
+#tinymce,
+#wpbody,
+#wpseo_meta *,
+.edit-post-sidebar *,
+.rtl .components-notice__content,
+.rtl .edit-post-visual-editor *,
+.rtl .editor-styles-wrapper,
+.rtl .media-frame,
+.rtl .media-frame .search,
+.rtl .media-frame input[type=email],
+.rtl .media-frame input[type=number],
+.rtl .media-frame input[type=password],
+.rtl .media-frame input[type=search],
+.rtl .media-frame input[type=tel],
+.rtl .media-frame input[type=text],
+.rtl .media-frame input[type=url],
+.rtl .media-frame select,
+.rtl .media-frame textarea,
+.rtl .media-modal,
+.rtl h1,
+.rtl h2,
+.rtl h3,
+.rtl h4,
+.rtl h5,
+.rtl h6,
+.woocommerce-layout *,
+body#tinymce.wp-editor {
+    font-family: Parastoo;
+}
+
+.edit-post-visual-editor .components-button {
+    font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif!important;
+    font-size:13px
+}
+
+/*.dashicons,*/
+/*.dashicons-before:before,*/
+/*.wpseo-metabox-menu ul li span.dashicons:before {*/
+/*    font-family: dashicons !important;*/
+/*}*/
+
+.components-card__header p,
+.rtl .quicktags-toolbar input,
+.rtl .wp-switch-editor,
+.woocommerce-summary__item-label p,
+.wooocommerce-task-card__header p {
+    font-family: Parastoo !important;
+}
+
+.mce-content-body {
+    font-family: Parastoo !important;
+    font-size: 16px;
+}
+
+.e-notice {
+    font-family: Parastoo !important;
+}
+
+.woocommerce-reports-wide .postbox .chart-legend li strong,
+.woocommerce-reports-wrap .postbox .chart-legend li strong{
+    font-family: Parastoo !important;
+}

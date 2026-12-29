@@ -1,0 +1,915 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Karina Captcha 2.0.0\n"
+"Report-Msgid-Bugs-To: https://karinaco.net/\n"
+"POT-Creation-Date: 2026-12-25 15:56+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: karina-captcha\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Language-Team: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: app/Controllers/AdminController.php:44 app/Views/admin/settings-page.php:95
+msgid "Karina Captcha Settings"
+msgstr ""
+
+#: app/Controllers/AdminController.php:45
+msgid "Karina Captcha"
+msgstr ""
+
+#: app/Controllers/AdminController.php:95
+msgid "Testing…"
+msgstr ""
+
+#: app/Controllers/AdminController.php:96
+msgid "The test could not be completed. Check your connection and try again."
+msgstr ""
+
+#: app/Controllers/AdminController.php:97 app/Views/admin/tab-general.php:57
+msgid "Show API key"
+msgstr ""
+
+#: app/Controllers/AdminController.php:98
+msgid "Hide API key"
+msgstr ""
+
+#: app/Controllers/AdminController.php:122
+msgid "Settings"
+msgstr ""
+
+#: app/Controllers/AdminController.php:126
+msgid "Docs"
+msgstr ""
+
+#: app/Controllers/AdminController.php:137
+#: app/Controllers/AdminController.php:167
+msgid "You do not have permission to perform this action."
+msgstr ""
+
+#: app/Controllers/AdminController.php:140
+msgid "Security check failed."
+msgstr ""
+
+#: app/Controllers/AdminController.php:180
+msgid "Enter your API key first."
+msgstr ""
+
+#: app/Controllers/AdminController.php:183
+msgid "The API address must be a valid http:// or https:// URL."
+msgstr ""
+
+#: app/Controllers/AdminController.php:203
+msgid "Unlimited"
+msgstr ""
+
+#: app/Controllers/AdminController.php:204
+msgid "Connected. Your plan is unlimited."
+msgstr ""
+
+#. translators: %s: number of tokens left.
+#: app/Controllers/AdminController.php:209
+msgid "Connected. Tokens left: %s"
+msgstr ""
+
+#: app/Controllers/AdminController.php:239
+msgid "Karina Captcha is active, but it does not protect any form until you add your API key."
+msgstr ""
+
+#: app/Controllers/AdminController.php:241
+msgid "Add API key"
+msgstr ""
+
+#: app/Controllers/AdminController.php:252
+msgid "Buy tokens"
+msgstr ""
+
+#: app/Controllers/AdminController.php:253
+msgid "Karina Captcha settings"
+msgstr ""
+
+#: app/Controllers/AdminController.php:257
+msgid "Karina Captcha:"
+msgstr ""
+
+#: app/Controllers/AdminController.php:277
+msgid "The API key was rejected. Check it on the settings page."
+msgstr ""
+
+#: app/Controllers/AdminController.php:279
+msgid "Your karinaco.net account has no active token package."
+msgstr ""
+
+#: app/Controllers/AdminController.php:281
+msgid "Your karinaco.net tokens are used up."
+msgstr ""
+
+#: app/Controllers/AdminController.php:283
+msgid "Your API key does not allow requests from this server's IP address."
+msgstr ""
+
+#: app/Controllers/AdminController.php:285 app/Models/ApiClient.php:281
+msgid "No API key is saved."
+msgstr ""
+
+#. translators: %s: technical details of the failure.
+#: app/Controllers/AdminController.php:291
+msgid "The Karina Captcha service could not be reached (%s)."
+msgstr ""
+
+#: app/Controllers/AdminController.php:302
+msgid "General"
+msgstr ""
+
+#: app/Controllers/AdminController.php:303
+msgid "Style"
+msgstr ""
+
+#: app/Controllers/AdminController.php:304
+msgid "Integrations"
+msgstr ""
+
+#: app/Controllers/AdminController.php:305
+msgid "Shortcode"
+msgstr ""
+
+#: app/Controllers/AdminController.php:306
+msgid "Help"
+msgstr ""
+
+#: app/Controllers/CaptchaController.php:148
+#: app/Controllers/CaptchaController.php:329
+#: app/Controllers/CaptchaController.php:416
+#: app/Controllers/CaptchaController.php:443
+#: app/Controllers/IntegrationController.php:320 app/Models/ApiClient.php:300
+msgid "Too many requests. Please wait a moment and try again."
+msgstr ""
+
+#: app/Controllers/CaptchaController.php:247
+msgid "Error: Invalid or expired session. Reload the page and try again."
+msgstr ""
+
+#: app/Controllers/CaptchaController.php:298
+#: app/Controllers/IntegrationController.php:331
+#: app/Controllers/IntegrationController.php:391
+#: app/Controllers/IntegrationController.php:576
+#: app/Controllers/IntegrationController.php:585
+#: app/Controllers/IntegrationController.php:588
+#: app/Controllers/IntegrationController.php:641
+#: app/Controllers/IntegrationController.php:715
+#: app/Controllers/IntegrationController.php:1042
+#: app/Controllers/IntegrationController.php:1093
+#: app/Controllers/IntegrationController.php:1138
+#: app/Controllers/IntegrationController.php:1180
+#: app/Controllers/IntegrationController.php:1222
+#: app/Controllers/IntegrationController.php:1232 app/Models/ApiClient.php:307
+#: app/Models/Validator.php:237
+msgid "Error: The security code is incorrect."
+msgstr ""
+
+#: app/Controllers/CaptchaController.php:299
+msgid "Please complete the security check before submitting."
+msgstr ""
+
+#: app/Controllers/CaptchaController.php:300
+msgid "The security check expired. Please solve the new challenge."
+msgstr ""
+
+#: app/Controllers/CaptchaController.php:301
+msgid "The security code was not correct. Please solve the new challenge and submit again."
+msgstr ""
+
+#: app/Controllers/CaptchaController.php:302 app/Views/captcha/wrapper.php:123
+#: app/Views/captcha/wrapper.php:124
+msgid "Reload captcha"
+msgstr ""
+
+#: app/Controllers/CaptchaController.php:303
+msgid "Verify"
+msgstr ""
+
+#. translators: %s: color name.
+#: app/Controllers/CaptchaController.php:305
+msgid "Select all %s shapes"
+msgstr ""
+
+#: app/Controllers/CaptchaController.php:306
+msgid "Type the characters you see"
+msgstr ""
+
+#: app/Controllers/CaptchaController.php:307
+msgid "Could not refresh. Click the icon to try again."
+msgstr ""
+
+#: app/Controllers/CaptchaController.php:308
+msgid "That selection was not correct. Here is a new challenge — please try again."
+msgstr ""
+
+#: app/Controllers/CaptchaController.php:309
+msgid "Please select at least one shape first."
+msgstr ""
+
+#: app/Controllers/CaptchaController.php:310
+msgid "Loading the security check…"
+msgstr ""
+
+#: app/Controllers/CaptchaController.php:311
+msgid "The security check is unavailable right now. You can submit the form."
+msgstr ""
+
+#: app/Controllers/IntegrationController.php:462
+#: app/Controllers/IntegrationController.php:776
+#: app/Controllers/IntegrationController.php:780
+#: app/Controllers/IntegrationController.php:783
+#: app/Controllers/IntegrationController.php:1223
+msgid "Security Check Failed"
+msgstr ""
+
+#: app/Controllers/IntegrationController.php:642
+msgid "Your comment has been kept below -- please solve the new challenge and submit again."
+msgstr ""
+
+#: app/Controllers/IntegrationController.php:782
+msgid "Go back, solve the new challenge and submit your comment again. Your text is still in the form."
+msgstr ""
+
+#: app/Models/ApiClient.php:67 app/Models/ApiClient.php:105
+msgid "The API returned an unexpected response."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: app/Models/ApiClient.php:314
+msgid "The API answered with HTTP %d."
+msgstr ""
+
+#: app/Models/ApiClient.php:420
+msgid "The security check is temporarily unavailable. Please try again in a few minutes."
+msgstr ""
+
+#: app/Models/Settings.php:209
+msgid "The API address must be a valid http:// or https:// URL. The previous value was kept."
+msgstr ""
+
+#: app/Models/Settings.php:334
+msgid "Drag-and-Drop Range Slider"
+msgstr ""
+
+#: app/Models/Settings.php:335 app/Views/admin/tab-help.php:27
+msgid "Puzzle Piece Slider"
+msgstr ""
+
+#: app/Models/Settings.php:336
+msgid "Color-Matching Geometric Shapes"
+msgstr ""
+
+#: app/Models/Settings.php:337
+msgid "Classic Text / Numeric Captcha"
+msgstr ""
+
+#: app/Models/Settings.php:355
+msgid "None (use theme default)"
+msgstr ""
+
+#. translators: %d: robot icon number
+#: app/Models/Settings.php:388 app/Models/Settings.php:414
+msgid "Robot %d"
+msgstr ""
+
+#: app/Models/Settings.php:451
+msgid "Light"
+msgstr ""
+
+#: app/Models/Settings.php:452
+msgid "Dark"
+msgstr ""
+
+#: app/Models/Settings.php:453
+msgid "Auto (follow device)"
+msgstr ""
+
+#: app/Views/admin/settings-page.php:55
+msgid "Connect to karinaco.net and choose how challenges behave."
+msgstr ""
+
+#: app/Views/admin/settings-page.php:56
+msgid "Choose how the captcha looks on your site."
+msgstr ""
+
+#: app/Views/admin/settings-page.php:57
+msgid "Turn the captcha on for the forms you want to protect."
+msgstr ""
+
+#: app/Views/admin/settings-page.php:58
+msgid "Add the captcha to your own forms."
+msgstr ""
+
+#: app/Views/admin/settings-page.php:59
+msgid "How Karina Captcha works, and answers to common questions."
+msgstr ""
+
+#: app/Views/admin/settings-page.php:83
+msgctxt "short captcha style name"
+msgid "Slider"
+msgstr ""
+
+#: app/Views/admin/settings-page.php:84
+msgctxt "short captcha style name"
+msgid "Puzzle"
+msgstr ""
+
+#: app/Views/admin/settings-page.php:85
+msgctxt "short captcha style name"
+msgid "Shapes"
+msgstr ""
+
+#: app/Views/admin/settings-page.php:86
+msgctxt "short captcha style name"
+msgid "Text"
+msgstr ""
+
+#: app/Views/admin/settings-page.php:109
+msgid "Karina"
+msgstr ""
+
+#: app/Views/admin/settings-page.php:113
+msgid "Karina Captcha sections"
+msgstr ""
+
+#: app/Views/admin/settings-page.php:126
+msgid "Need help?"
+msgstr ""
+
+#: app/Views/admin/settings-page.php:127
+msgid "Read the guide and the answers to common questions."
+msgstr ""
+
+#: app/Views/admin/settings-page.php:129
+msgid "Help center"
+msgstr ""
+
+#. translators: %s: plugin version number.
+#: app/Views/admin/settings-page.php:139
+msgid "Version %s"
+msgstr ""
+
+#: app/Views/admin/settings-page.php:147
+msgid "All good"
+msgstr ""
+
+#: app/Views/admin/settings-page.php:149 app/Views/admin/settings-page.php:267
+msgid "Needs attention"
+msgstr ""
+
+#: app/Views/admin/settings-page.php:151
+msgid "Not connected"
+msgstr ""
+
+#: app/Views/admin/settings-page.php:172
+msgid "Save Changes"
+msgstr ""
+
+#: app/Views/admin/settings-page.php:177
+msgid "Overview"
+msgstr ""
+
+#: app/Views/admin/settings-page.php:184
+msgid "Protection status"
+msgstr ""
+
+#: app/Views/admin/settings-page.php:186
+msgid "Smart protection for your forms"
+msgstr ""
+
+#: app/Views/admin/settings-page.php:190
+msgid "Add your karinaco.net API key on the General tab to start protecting your forms."
+msgstr ""
+
+#: app/Views/admin/settings-page.php:192
+msgid "Connected. Turn on the forms you want to protect on the Integrations tab."
+msgstr ""
+
+#: app/Views/admin/settings-page.php:194
+msgid "Karina Captcha is active: every protected form is checked by the karinaco.net service."
+msgstr ""
+
+#: app/Views/admin/settings-page.php:202
+msgid "Tokens left"
+msgstr ""
+
+#: app/Views/admin/settings-page.php:206
+msgid "Protected forms"
+msgstr ""
+
+#: app/Views/admin/settings-page.php:210
+msgid "Default style"
+msgstr ""
+
+#: app/Views/admin/settings-page.php:241
+msgid "Karina Captcha service is active"
+msgstr ""
+
+#: app/Views/admin/settings-page.php:242
+msgid "No errors from the service in the last 24 hours."
+msgstr ""
+
+#: app/Views/admin/settings-page.php:244
+msgid "The service reported a problem"
+msgstr ""
+
+#. translators: 1: time since the failure (e.g. "5 mins"), 2: error details.
+#: app/Views/admin/settings-page.php:250
+msgid "Last API error, %1$s ago: %2$s"
+msgstr ""
+
+#: app/Views/admin/settings-page.php:258
+msgid "Not connected yet"
+msgstr ""
+
+#: app/Views/admin/settings-page.php:259
+msgid "Until an API key is saved, Karina Captcha does not protect any form."
+msgstr ""
+
+#: app/Views/admin/settings-page.php:265
+msgid "Working normally"
+msgstr ""
+
+#: app/Views/admin/settings-page.php:269
+msgid "Inactive"
+msgstr ""
+
+#: app/Views/admin/settings-page.php:279
+msgid "Settings saved."
+msgstr ""
+
+#: app/Views/admin/tab-general.php:24
+msgid "API connection"
+msgstr ""
+
+#: app/Views/admin/tab-general.php:25 app/Views/admin/tab-general.php:120
+msgid "Challenge"
+msgstr ""
+
+#: app/Views/admin/tab-general.php:26 app/Views/admin/tab-general.php:158
+msgid "Advanced"
+msgstr ""
+
+#: app/Views/admin/tab-general.php:31
+msgid "General settings sections"
+msgstr ""
+
+#: app/Views/admin/tab-general.php:44
+msgid "Secure connection to karinaco.net"
+msgstr ""
+
+#: app/Views/admin/tab-general.php:45
+msgid "Challenges are created and answers are checked by the Karina Captcha service on karinaco.net, so your site never holds a solution. Showing a challenge is free; each checked challenge costs 1 token."
+msgstr ""
+
+#: app/Views/admin/tab-general.php:51
+msgid "API key"
+msgstr ""
+
+#. translators: %s: "Sign up at karinaco.net" link.
+#: app/Views/admin/tab-general.php:66
+msgid "No API key yet? %s, then create a key under API tokens. Until a key is saved, Karina Captcha does not protect any form."
+msgstr ""
+
+#: app/Views/admin/tab-general.php:67
+msgid "Sign up at karinaco.net"
+msgstr ""
+
+#: app/Views/admin/tab-general.php:72
+msgid "The key stays on this server: visitors' browsers never see it."
+msgstr ""
+
+#: app/Views/admin/tab-general.php:77
+msgid "API address"
+msgstr ""
+
+#. translators: %s: default API address.
+#: app/Views/admin/tab-general.php:85
+msgid "Leave as %s unless support asks you to change it."
+msgstr ""
+
+#: app/Views/admin/tab-general.php:94
+msgid "Test connection"
+msgstr ""
+
+#: app/Views/admin/tab-general.php:100
+msgid "When the service is unavailable"
+msgstr ""
+
+#: app/Views/admin/tab-general.php:101
+msgid "Applies when the service cannot be reached, the API key is rejected or your tokens are used up. Accepting keeps you (and your customers) from being locked out of the login form; rejecting keeps bots out at the cost of blocking everyone."
+msgstr ""
+
+#: app/Views/admin/tab-general.php:106
+msgid "Accept submissions without a captcha (recommended)"
+msgstr ""
+
+#: app/Views/admin/tab-general.php:110
+msgid "Reject submissions until the service is back"
+msgstr ""
+
+#: app/Views/admin/tab-general.php:121
+msgid "What visitors solve, and for how long it stays valid."
+msgstr ""
+
+#: app/Views/admin/tab-general.php:127
+msgid "Active captcha style"
+msgstr ""
+
+#: app/Views/admin/tab-general.php:128
+msgid "Choose the captcha variant served by default. You can give individual forms a different style on the Integrations tab."
+msgstr ""
+
+#: app/Views/admin/tab-general.php:142
+msgid "Token lifetime"
+msgstr ""
+
+#: app/Views/admin/tab-general.php:143
+msgid "How long a single captcha challenge stays valid. Default: 120 seconds."
+msgstr ""
+
+#: app/Views/admin/tab-general.php:149 app/Views/admin/tab-general.php:172
+#: app/Views/admin/tab-general.php:193
+msgid "seconds"
+msgstr ""
+
+#: app/Views/admin/tab-general.php:159
+msgid "Fine-tune timeouts and abuse limits."
+msgstr ""
+
+#: app/Views/admin/tab-general.php:165
+msgid "API timeout"
+msgstr ""
+
+#: app/Views/admin/tab-general.php:166
+msgid "How long to wait for the service before treating it as unavailable. Default: 5 seconds."
+msgstr ""
+
+#: app/Views/admin/tab-general.php:178
+msgid "Refresh rate limit"
+msgstr ""
+
+#: app/Views/admin/tab-general.php:179
+msgid "Maximum number of captcha challenge reloads allowed from a single IP address within the time window. This stops the refresh endpoint from being farmed by bots. Default: 20 requests per 60 seconds. Set either field to 0 to disable the limit (not recommended). Raise the limit for sites where many visitors share one IP (large offices, some mobile networks)."
+msgstr ""
+
+#: app/Views/admin/tab-general.php:186
+msgid "requests"
+msgstr ""
+
+#: app/Views/admin/tab-general.php:189
+msgid "per"
+msgstr ""
+
+#: app/Views/admin/tab-help.php:13
+msgid "Getting started"
+msgstr ""
+
+#: app/Views/admin/tab-help.php:15
+msgid "Sign up at karinaco.net, create an API key and paste it on the General tab. Until a key is saved, no form is protected."
+msgstr ""
+
+#: app/Views/admin/tab-help.php:16
+msgid "Choose a captcha style on the General tab."
+msgstr ""
+
+#: app/Views/admin/tab-help.php:17
+msgid "Toggle the integrations you want under the Integrations tab."
+msgstr ""
+
+#: app/Views/admin/tab-help.php:18
+msgid "Optionally pick a different captcha style for each form on the Integrations tab (for example Puzzle on the login form and Slider on comments)."
+msgstr ""
+
+#: app/Views/admin/tab-help.php:19
+msgid "For custom HTML forms, drop the [karina_captcha] shortcode anywhere inside your <form> tag."
+msgstr ""
+
+#: app/Views/admin/tab-help.php:22
+msgid "Captcha styles"
+msgstr ""
+
+#: app/Views/admin/tab-help.php:24
+msgid "Drag-and-Drop Slider"
+msgstr ""
+
+#: app/Views/admin/tab-help.php:25
+msgid "Visitor drags a handle along a track to a randomly placed target."
+msgstr ""
+
+#: app/Views/admin/tab-help.php:28
+msgid "Visitor slides a missing puzzle piece into its randomly placed slot."
+msgstr ""
+
+#: app/Views/admin/tab-help.php:30
+msgid "Color-Matching Shapes"
+msgstr ""
+
+#: app/Views/admin/tab-help.php:31
+msgid "Visitor clicks every shape matching the requested color."
+msgstr ""
+
+#: app/Views/admin/tab-help.php:33
+msgid "Classic Text Captcha"
+msgstr ""
+
+#: app/Views/admin/tab-help.php:34
+msgid "Visitor types the distorted alphanumeric characters shown."
+msgstr ""
+
+#: app/Views/admin/tab-help.php:37
+msgid "Security model"
+msgstr ""
+
+#: app/Views/admin/tab-help.php:39
+msgid "Challenges are created and answers are checked by the Karina Captcha service on karinaco.net. The solution never reaches your site or the visitor's browser as data."
+msgstr ""
+
+#: app/Views/admin/tab-help.php:40
+msgid "Each challenge has a single-use token (default 2 minute lifetime) that belongs to your API key only."
+msgstr ""
+
+#: app/Views/admin/tab-help.php:41
+msgid "Mouse trajectory is recorded and validated: bots that snap directly to the target are rejected."
+msgstr ""
+
+#: app/Views/admin/tab-help.php:42
+msgid "A CSS-hidden honeypot field traps blind form fillers before any token is spent."
+msgstr ""
+
+#: app/Views/admin/tab-help.php:43
+msgid "Your API key stays on your server: the visitor's browser talks only to your site."
+msgstr ""
+
+#: app/Views/admin/tab-help.php:46
+msgid "Tokens"
+msgstr ""
+
+#: app/Views/admin/tab-help.php:48
+msgid "Showing a challenge is free. Each checked challenge costs 1 token, whether the answer is right or wrong; checking it again before the form is submitted is free."
+msgstr ""
+
+#: app/Views/admin/tab-help.php:49
+msgid "Empty answers, filled honeypots and unknown or expired challenges are rejected without spending a token."
+msgstr ""
+
+#: app/Views/admin/tab-help.php:50
+msgid "If the service is unreachable or your tokens run out, the General tab decides whether forms accept submissions meanwhile."
+msgstr ""
+
+#: app/Views/admin/tab-help.php:53
+msgid "Comment forms and page caching"
+msgstr ""
+
+#: app/Views/admin/tab-help.php:55
+msgid "On the comment form the captcha appears directly above the submit button. The answer is checked before the comment is posted; a wrong, empty or expired answer is shown beneath the captcha together with a new challenge."
+msgstr ""
+
+#: app/Views/admin/tab-help.php:56
+msgid "Each visitor's browser loads its own challenge when they start using the form, so cached pages (LiteSpeed Cache, WP Rocket ...) never serve an expired captcha, and page views never call the service."
+msgstr ""
+
+#: app/Views/admin/tab-help.php:57
+msgid "wpDiscuz: turn on the wpDiscuz integration to protect its comment and reply forms."
+msgstr ""
+
+#: app/Views/admin/tab-help.php:60
+msgid "Per-form captcha style"
+msgstr ""
+
+#: app/Views/admin/tab-help.php:61
+msgid "Every form on the Integrations tab has its own style menu. Developers can go further — for example a different style for one specific Contact Form 7, Gravity Forms or WPForms form — with the captchapress_form_style filter:"
+msgstr ""
+
+#: app/Views/admin/tab-help.php:72
+msgid "Programmatic verification"
+msgstr ""
+
+#: app/Views/admin/tab-help.php:73
+msgid "In your own form handler, verify the captcha with:"
+msgstr ""
+
+#: app/Views/admin/tab-integrations.php:27
+msgid "WordPress core forms"
+msgstr ""
+
+#: app/Views/admin/tab-integrations.php:28
+msgid "Login, registration, password and comment forms."
+msgstr ""
+
+#: app/Views/admin/tab-integrations.php:30
+msgid "Login form"
+msgstr ""
+
+#: app/Views/admin/tab-integrations.php:31
+msgid "Registration form"
+msgstr ""
+
+#: app/Views/admin/tab-integrations.php:32
+msgid "Lost password form"
+msgstr ""
+
+#: app/Views/admin/tab-integrations.php:33
+msgid "Comment form"
+msgstr ""
+
+#: app/Views/admin/tab-integrations.php:38
+msgid "Third-party form plugins"
+msgstr ""
+
+#: app/Views/admin/tab-integrations.php:39
+msgid "Forms built with other plugins."
+msgstr ""
+
+#: app/Views/admin/tab-integrations.php:41
+msgid "Gravity Forms"
+msgstr ""
+
+#: app/Views/admin/tab-integrations.php:42
+msgid "Contact Form 7"
+msgstr ""
+
+#: app/Views/admin/tab-integrations.php:43
+msgid "WPForms"
+msgstr ""
+
+#: app/Views/admin/tab-integrations.php:44
+msgid "Digits (Mobile OTP login & registration)"
+msgstr ""
+
+#: app/Views/admin/tab-integrations.php:45
+msgid "wpDiscuz (comment & reply forms)"
+msgstr ""
+
+#: app/Views/admin/tab-integrations.php:50
+msgid "WooCommerce"
+msgstr ""
+
+#: app/Views/admin/tab-integrations.php:51
+msgid "Store account and checkout forms."
+msgstr ""
+
+#: app/Views/admin/tab-integrations.php:53
+msgid "My Account login"
+msgstr ""
+
+#: app/Views/admin/tab-integrations.php:54
+msgid "My Account registration"
+msgstr ""
+
+#: app/Views/admin/tab-integrations.php:55
+msgid "Checkout"
+msgstr ""
+
+#: app/Views/admin/tab-integrations.php:56
+msgid "Lost password"
+msgstr ""
+
+#: app/Views/admin/tab-integrations.php:63
+msgid "Turn the captcha on for each form you want to protect. Use the style menu next to a form to give it its own captcha style; \"Default\" uses the style chosen on the General tab."
+msgstr ""
+
+#. translators: %s: form name, e.g. "Login form".
+#: app/Views/admin/tab-integrations.php:90
+msgid "Captcha style for: %s"
+msgstr ""
+
+#. translators: %s: name of the default captcha style.
+#: app/Views/admin/tab-integrations.php:98
+msgid "Default (%s)"
+msgstr ""
+
+#: app/Views/admin/tab-shortcode.php:13
+msgid "Shortcode reference"
+msgstr ""
+
+#: app/Views/admin/tab-shortcode.php:15
+msgid "Drop the captcha into any page, post or widget area with the following shortcode:"
+msgstr ""
+
+#: app/Views/admin/tab-shortcode.php:18
+msgid "You can override the active style per-instance with the style attribute:"
+msgstr ""
+
+#: app/Views/admin/tab-shortcode.php:26
+msgid "For backwards compatibility, the older tag [captchapress] also works."
+msgstr ""
+
+#: app/Views/admin/tab-shortcode.php:28
+msgid "Placing the captcha in a custom form"
+msgstr ""
+
+#: app/Views/admin/tab-shortcode.php:30
+msgid "Place the shortcode anywhere inside your <form> markup. The plugin renders the interactive widget plus hidden fields (token, answer, trajectory, honeypot and a guard marker). On submit, validate the request server-side as follows:"
+msgstr ""
+
+#: app/Views/admin/tab-shortcode.php:37
+msgid "How custom forms are protected"
+msgstr ""
+
+#: app/Views/admin/tab-shortcode.php:39
+msgid "The widget emits a hidden guard field. If a submission carries that guard but a missing, blank or invalid token, the plugin blocks it automatically (HTTP 403) — so a bot cannot bypass the captcha simply by clearing the token field."
+msgstr ""
+
+#: app/Views/admin/tab-shortcode.php:42
+msgid "Important:"
+msgstr ""
+
+#: app/Views/admin/tab-shortcode.php:43
+msgid "a bot that strips the entire widget markup (including the guard) from its POST is indistinguishable from a legitimate submission to a form that never had a captcha, so the automatic gate cannot catch that case on its own. For custom forms, always do ONE of the following:"
+msgstr ""
+
+#: app/Views/admin/tab-shortcode.php:46
+msgid "Call verify_request() in your own form handler (shown above) — the most reliable option; or"
+msgstr ""
+
+#: app/Views/admin/tab-shortcode.php:48
+msgid "Force the global gate to require a valid captcha for your form's submission by returning true from the captchapress_require_captcha filter for that request:"
+msgstr ""
+
+#: app/Views/admin/tab-style.php:32
+msgid "Widget appearance"
+msgstr ""
+
+#: app/Views/admin/tab-style.php:33
+msgid "Colors, icon and branding of the captcha box."
+msgstr ""
+
+#: app/Views/admin/tab-style.php:39
+msgid "Color mode"
+msgstr ""
+
+#: app/Views/admin/tab-style.php:40
+msgid "Light or dark appearance for the captcha widget. \"Auto\" follows each visitor's device setting."
+msgstr ""
+
+#: app/Views/admin/tab-style.php:54
+msgid "Robot icon"
+msgstr ""
+
+#: app/Views/admin/tab-style.php:55
+msgid "Click an icon to use it inside the \"I am not a robot\" box."
+msgstr ""
+
+#: app/Views/admin/tab-style.php:69
+msgid "Link the Karina Captcha label to the product page"
+msgstr ""
+
+#: app/Views/admin/tab-style.php:70
+msgid "Off by default: the small \"Karina Captcha\" label on the captcha is plain text. When checked, it links to karinaco.net."
+msgstr ""
+
+#: app/Views/admin/tab-style.php:83 app/Views/admin/tab-style.php:90
+msgid "Font"
+msgstr ""
+
+#: app/Views/admin/tab-style.php:84
+msgid "Choose a bundled web font to apply across your site. Select \"None\" to keep your theme font."
+msgstr ""
+
+#: app/Views/admin/tab-style.php:104
+msgctxt "font preview sample (right-to-left)"
+msgid "Hello World - Karina Captcha 1234567890"
+msgstr ""
+
+#: app/Views/admin/tab-style.php:105
+msgctxt "font preview sample (left-to-right)"
+msgid "The quick brown fox 1234567890"
+msgstr ""
+
+#: app/Views/admin/tab-style.php:112
+msgid "Front-end pages"
+msgstr ""
+
+#: app/Views/admin/tab-style.php:113
+msgid "Load and apply the selected font on your site's pages."
+msgstr ""
+
+#: app/Views/admin/tab-style.php:123
+msgid "Login pages (wp-login.php)"
+msgstr ""
+
+#: app/Views/admin/tab-style.php:124
+msgid "Load and apply the selected font on the login, registration and password pages."
+msgstr ""
+
+#: app/Views/captcha/wrapper.php:57
+msgid "Protected by Karina Captcha"
+msgstr ""
+
+#: app/Views/captcha/wrapper.php:89
+msgid "I am not a robot"
+msgstr ""
+
+#: app/Views/captcha/wrapper.php:141
+msgid "Leave this field empty"
+msgstr ""
+
+#. Description of the plugin
+#: karina-captcha.php
+msgid "Interactive captcha for WordPress forms as a service: 4 challenge styles, mouse-trajectory analysis, one-time tokens and honeypot protection, verified by the Karina Captcha API on karinaco.net. Integrates with Gravity Forms, Contact Form 7, WPForms, wpDiscuz, WooCommerce, Digits and WordPress core forms."
+msgstr ""
